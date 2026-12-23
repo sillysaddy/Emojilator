@@ -73,7 +73,7 @@ jobs:
             --ks build/debug.keystore \
             --ks-pass pass:android \
             --key-pass pass:android \
-            --out Calculator.apk \
+            --out emojilator.apk \
             build/apk/aligned.apk
 
       - name: Upload APK
