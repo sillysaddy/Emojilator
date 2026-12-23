@@ -79,5 +79,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Calculator-APK
-          path: Calculator.apk
+          name: Emojilator-APK
+          path: emojilator.apk
